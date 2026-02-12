@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "title": "Building Production-Ready AI Agents",
+        "excerpt": "A comprehensive guide to architecting AI agents that scale in production environments. Learn patterns for reliability, observability, and graceful degradation.",
+        "slug": "building-production-ready-ai-agents",
+        "date": "2026-01-15"
+    },
+    {
+        "id": 2,
+        "title": "LangChain vs LangGraph: A Deep Dive",
+        "excerpt": "Comparing two powerful frameworks for building LLM applications. When to choose one over the other and how to migrate between them.",
+        "slug": "langchain-vs-langgraph-deep-dive",
+        "date": "2026-01-08"
+    },
+    {
+        "id": 3,
+        "title": "Optimizing FastAPI for ML Workloads",
+        "excerpt": "Strategies for serving machine learning models efficiently with FastAPI. Covers async patterns, batching, and GPU memory management.",
+        "slug": "optimizing-fastapi-ml-workloads",
+        "date": "2025-12-20"
+    },
+    {
+        "id": 4,
+        "title": "The Architecture of Modern AI Agents",
+        "excerpt": "Exploring the design patterns behind autonomous AI systems. From simple chains to complex multi-agent orchestration frameworks.",
+        "slug": "architecture-modern-ai-agents",
+        "date": "2025-12-10"
+    },
+    {
+        "id": 5,
+        "title": "RAG Systems: Beyond the Basics",
+        "excerpt": "Advanced retrieval-augmented generation techniques for production use. Hybrid search, re-ranking, and chunk optimization strategies.",
+        "slug": "rag-systems-beyond-basics",
+        "date": "2025-11-28"
+    },
+    {
+        "id": 6,
+        "title": "Building Reliable AI Pipelines with Python",
+        "excerpt": "End-to-end guide on creating robust data and inference pipelines. Error handling, retry logic, and monitoring for AI workflows.",
+        "slug": "reliable-ai-pipelines-python",
+        "date": "2025-11-15"
+    }
+]
